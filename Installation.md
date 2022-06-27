@@ -75,10 +75,10 @@ Note that this last command only works in the terminal where you run it.
 To build the image go to the project main folder and build the docker image with the command:
 
 ```
-docker image build -t roma_agro_swarm_accelerated .
+docker image build -t agro_swarm_accelerated .
 ```
 ```
-run -it -v $HOME/<yourPathTo"roma_agroSwarm_accelerated">:/home/cscarbone roma_agro_swarm_accelerated
+run -it -v $HOME/<yourPathTo"roma_agroSwarm_accelerated">:/home/cscarbone agro_swarm_accelerated
 ```
 
 Now you can compile the project
