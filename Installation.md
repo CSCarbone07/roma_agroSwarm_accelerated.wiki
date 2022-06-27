@@ -9,7 +9,7 @@ In this guide we explain how to install our system, for this you need to downloa
 
 There are two ways to achieve this:
 
-## Regular Installation
+# Regular Installation
 
 First start by downloading our project in your preferred folder with the command:
 
@@ -40,11 +40,11 @@ make -j4
 
 When you make changes to the code you only need to run the last command to recompile the project.
 
-## Dockers Installation
+# Dockers Installation
 
 If you are having troubles with dependencies you may use our *Dockerfile* to use our simulator. 
 
-### Getting dockers
+## Getting dockers
 
 Dockers is a container system which allows you to run programs with isolated libraries and drivers so you do not have to worry about incompatibilities with the library versions used for your other projects. If you have never used dockers before, it would be healthy to take a look to the [basic terminology](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/container-docker-introduction/docker-terminology) so you can understand better what is going on during the steps presented in this guide.
 
@@ -70,7 +70,7 @@ newgrp docker
 ```
 Note that this last command only works in the terminal where you run it.
 
-### To build and compile
+## To build and compile
 
 To build the image go to the project main folder and build the docker image with the command:
 
@@ -103,8 +103,7 @@ make -j4
 ```
 
 
-
-## Running the simulation
+# Running the simulation
 
 To run a single run of the simulator you need to use the command (in the build folder)
 
