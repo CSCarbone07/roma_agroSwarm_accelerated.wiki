@@ -1,4 +1,4 @@
-Welcome to the AgroSwarm wiki!
+Welcome to the AgroSwarm accelerated wiki!
 
 # Introduction
 
